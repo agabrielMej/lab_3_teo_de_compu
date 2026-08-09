@@ -99,4 +99,4 @@ Cada imagen corresponde al árbol sintáctico de una de las expresiones almacena
 
 Video de ejecución del programa:
 
-**YouTube:** [Agregar enlace del video aquí]
+**YouTube:** https://www.youtube.com/watch?v=61OP6aktSF0
